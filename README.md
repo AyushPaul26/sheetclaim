@@ -3,7 +3,7 @@
 Verify a structured numeric claim against the original Excel cells before an agent publishes a report. The result contains a verdict, reasons and the source cells used for the value, metric, scale and reporting period. Runs locally.
 
 ```sh
-pip install sheetclaim
+pip install https://github.com/RionHwang0/sheetclaim/releases/download/v0.1.0/sheetclaim-0.1.0-py3-none-any.whl
 ```
 
 For a reproducible example, download Microsoft's [FY25 Q4 financial statements](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/FinancialStatementFY25q4) as `msft.xlsx`.
